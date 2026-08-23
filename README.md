@@ -1,2 +1,54 @@
-# Food-Safety-Inspection-Analytics-PowerBI
-Interactive Power BI dashboard analyzing food safety inspections, violations, compliance, risk categories, and inspection trends.
+# Food Safety & Inspection Analytics Dashboard | Power BI
+
+## 📊 Project Overview
+
+This project presents an interactive **Food Safety & Inspection Analytics Dashboard** built using **Microsoft Power BI**. The dashboard analyzes food safety inspection data to identify compliance levels, inspection trends, violations, risk patterns, and establishment-related insights.
+
+## 🎯 Objectives
+
+* Analyze food safety inspection performance
+* Monitor inspection and compliance trends
+* Identify common food safety violations
+* Understand risk patterns across establishments
+* Provide interactive insights for better decision-making
+
+## 🛠️ Tools & Technologies
+
+* **Power BI**
+* **Power Query**
+* **DAX**
+* **Microsoft Excel**
+* **Data Cleaning & Transformation**
+* **Data Visualization**
+
+## 📈 Dashboard Features
+
+* KPI cards for key performance indicators
+* Inspection trend analysis
+* Compliance rate analysis
+* Violation analysis
+* Food category analysis
+* Establishment-type analysis
+* Interactive slicers and filters
+* Risk and compliance overview
+
+## 💡 Key Insights
+
+The dashboard helps identify:
+
+* Overall inspection and compliance performance
+* Frequently occurring food safety violations
+* Trends in inspections over time
+* Food categories with higher violation levels
+* Establishment types requiring greater attention
+* Areas where food safety performance can be improved
+
+## 📂 Project File
+
+The complete **Power BI `.pbix` file** is included in this repository.
+
+## 👩‍💻 Created By
+
+**Sakshi Patil**
+
+Aspiring Data Analyst | Power BI | Excel | SQL | Python | Tableau
