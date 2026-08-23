@@ -6,11 +6,13 @@ This project presents an interactive **Food Safety & Inspection Analytics Dashbo
 
 ## 🎯 Objectives
 
-* Analyze food safety inspection performance
-* Monitor inspection and compliance trends
-* Identify common food safety violations
-* Understand risk patterns across establishments
-* Provide interactive insights for better decision-making
+* To analyze food safety inspection performance
+* To monitor inspection and compliance trends
+* To identify common food safety violations
+* To analyze risk patterns across different establishments
+* To identify food categories with higher violation levels
+* To provide interactive insights for better decision-making
+
 
 ## 🛠️ Tools & Technologies
 
