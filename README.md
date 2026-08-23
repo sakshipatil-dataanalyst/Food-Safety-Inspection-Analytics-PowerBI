@@ -22,6 +22,9 @@ This project presents an interactive **Food Safety & Inspection Analytics Dashbo
 * **Data Visualization**
 
 ## 📈 Dashboard Features
+## 📸 Dashboard Preview
+
+![Food Safety & Inspection Analytics Dashboard](Food-Safety-Dashboard.png)
 
 * KPI cards for key performance indicators
 * Inspection trend analysis
